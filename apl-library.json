@@ -1,0 +1,18 @@
+{
+  "name": "acme",
+  "version": "1.0.0",
+  "title": "مكتبة acme للغة APL",
+  "description": "بروتوكول ACME. كلمات عربية للغة APL تلف حزمة acme.",
+  "entry": "acme_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acme"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acme"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acme"
+}
